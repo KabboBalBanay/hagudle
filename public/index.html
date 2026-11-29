@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="bn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>হাগু</title><meta name="description" content="শব্দ বদলে বদলে হাগু-তে পৌঁছাও। প্রতিদিন নতুন ধাঁধা।"><meta property="og:title" content="হাগু 💩"><meta property="og:description" content="প্রতিদিনের বাংলা শব্দ-সিঁড়ি খেলা"><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💩</text></svg>">
+<title>হাগুতেন</title><meta name="description" content="শব্দ বদলে বদলে হাগু-তে পৌঁছাও। প্রতিদিন নতুন ধাঁধা।"><meta property="og:title" content="হাগুতেন 💩"><meta property="og:description" content="প্রতিদিনের বাংলা শব্দ-সিঁড়ি খেলা"><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💩</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#faf6ef;--fg:#2b2118;--mut:#7a6a5a;--card:#fff;--line:#e3d8c8;--acc:#8a4b1f;--bad:#c0392b;--ok:#2e7d4f;
@@ -33,7 +33,7 @@ h1{font-size:40px;margin:0;color:var(--acc)}.logo{display:flex;align-items:cente
 .win{text-align:center;background:var(--card);border:1px solid var(--ok);border-radius:12px;padding:14px;margin-top:14px}
 .win h2{margin:0 0 6px;color:var(--ok)}
 .share{font:inherit;margin-top:10px;min-height:46px;padding:8px 18px;border-radius:10px;border:0;background:var(--acc);color:var(--bg);font-weight:600;cursor:pointer}.sq{font-size:22px;letter-spacing:2px;margin-top:6px}</style></head><body><main>
-<div class="logo"><svg viewBox="0 0 64 64" role="img" aria-label="হাগু লোগো"><ellipse cx="32" cy="48" rx="26" ry="12" fill="#7a4a21"/><ellipse cx="32" cy="35" rx="19" ry="10" fill="#8a5a2b"/><ellipse cx="32" cy="24" rx="12" ry="8" fill="#9a6a38"/><path d="M32 5c6 4 7 9 3 14h-9c-4-5-2-10 6-14z" fill="#a8763f"/><circle cx="24" cy="46" r="4.5" fill="#fff"/><circle cx="40" cy="46" r="4.5" fill="#fff"/><circle cx="25" cy="47" r="2.2" fill="#2b1a0c"/><circle cx="39" cy="47" r="2.2" fill="#2b1a0c"/><path d="M26 54q6 5 12 0" stroke="#2b1a0c" stroke-width="2" stroke-linecap="round" fill="none"/></svg><h1>হাগু</h1></div>
+<div class="logo"><svg viewBox="0 0 64 64" role="img" aria-label="হাগুতেন লোগো"><ellipse cx="32" cy="48" rx="26" ry="12" fill="#7a4a21"/><ellipse cx="32" cy="35" rx="19" ry="10" fill="#8a5a2b"/><ellipse cx="32" cy="24" rx="12" ry="8" fill="#9a6a38"/><path d="M32 5c6 4 7 9 3 14h-9c-4-5-2-10 6-14z" fill="#a8763f"/><circle cx="24" cy="46" r="4.5" fill="#fff"/><circle cx="40" cy="46" r="4.5" fill="#fff"/><circle cx="25" cy="47" r="2.2" fill="#2b1a0c"/><circle cx="39" cy="47" r="2.2" fill="#2b1a0c"/><path d="M26 54q6 5 12 0" stroke="#2b1a0c" stroke-width="2" stroke-linecap="round" fill="none"/></svg><h1>হাগুতেন</h1></div>
 <p class="sub">শব্দ বদলে বদলে লক্ষ্যে পৌঁছাও। প্রতি ধাপে শুধু একটা জিনিস বদলানো যাবে: কার, নয়তো অক্ষর।</p>
 <div class="stats"><div>লক্ষ্য<b>হাগু</b></div><div>সেরা<b id="par">-</b></div><div>তোমার ধাপ<b id="mv">0</b></div></div>
 <div class="tiles" id="tiles"></div>
@@ -76,7 +76,7 @@ async function begin(isDaily){
  cur=hist[hist.length-1];draw()}
 function shareText(){
  const m=hist.length-1,sq=hist.slice(1).map((w,i)=>{const a=D[hist[i]],b=D[w];return b<a?'🟩':b>a?'🟥':'🟨'}).join('');
- return `হাগু 💩 ${daily?'#'+no:'(র‍্যান্ডম)'}\n${m} ধাপ · সেরা ${D[start]}${m===D[start]?' ⭐':''}\n${sq}\n${location.origin+location.pathname}`}
+ return `হাগুতেন 💩 ${daily?'#'+no:'(র‍্যান্ডম)'}\n${m} ধাপ · সেরা ${D[start]}${m===D[start]?' ⭐':''}\n${sq}\n${location.origin+location.pathname}`}
 function draw(){
  const u=U[cur],won=cur===T,moves=hist.length-1;
  $('par').textContent=D[start];$('mv').textContent=moves;
